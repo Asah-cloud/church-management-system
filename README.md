@@ -1,10 +1,10 @@
 # Parish Portal — Church Management System
 
-A full church management system built for a Catholic parish in Ghana, with an **admin back office** and a **member self-service portal**.
+A full church management system, designed and built by me for a Catholic parish in Ghana, with an **admin back office** and a **member self-service portal**.
 
 Built with **Laravel 13, Filament 5, Livewire 4, Tailwind CSS** and **Spatie Laravel Permission**, and covered by **Pest feature tests**.
 
-> Built as client work and now running in production for the parish. This repository contains the application code only — no production configuration, member data or backups.
+> This repository contains the application code only — no production configuration, member data or backups.
 
 ## Features
 
