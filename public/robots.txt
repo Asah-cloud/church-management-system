@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Private areas must not be crawled or shown in search results.
+Disallow: /admin/
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /family
+Disallow: /societies
+Disallow: /ministries
+Disallow: /education
+Disallow: /sacraments
+Disallow: /news-feed
+Disallow: /my-donations
+Disallow: /contact-admin
+Disallow: /announcements/
+
+Sitemap: https://olqpmadina.org/sitemap.xml

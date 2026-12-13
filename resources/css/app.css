@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Work Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Fraunces', ui-serif, Georgia, serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+    /* "Sanctuary at dusk" palette */
+    --color-ink-navy: #141b2e;      /* page background — dusk sky */
+    --color-ink-panel: #1e2a47;     /* sidebar / card panels */
+    --color-gold: #d4a853;          /* candlelight accent */
+    --color-rose: #c1495a;          /* stained-glass secondary accent */
+    --color-ivory: #f7f2e7;         /* light card surfaces */
+    --color-mist: #8a96b3;          /* muted text on dark */
+}
+
+@layer utilities {
+    /* Subtle pulse for active dots / candle-like indicators */
+    @keyframes pulse-glow {
+        0%, 100% { box-shadow: 0 0 0 0 rgba(212, 168, 83, 0.55); }
+        50% { box-shadow: 0 0 0 6px rgba(212, 168, 83, 0); }
+    }
+    .animate-pulse-glow {
+        animation: pulse-glow 2s ease-in-out infinite;
+    }
+
+    /* Soft lift + glow on hover for cards and nav items */
+    .hover-lift {
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .hover-lift:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 24px -8px rgba(212, 168, 83, 0.25);
+    }
+}
